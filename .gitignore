@@ -1,0 +1,9 @@
+# Ignore node modules (too big, can be installed using npm install)
+node_modules/
+
+# Ignore build/output folders
+dist/
+out/
+
+# Logs
+*.log

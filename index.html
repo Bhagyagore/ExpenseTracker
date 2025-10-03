@@ -1,0 +1,36 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Expense Tracker (SQLite)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background:#f8f9fb; }
+    .controls { margin-bottom: 12px; }
+    input { padding: 8px; margin-right: 6px; }
+    button { padding: 8px 12px; }
+    ul { list-style: none; padding: 0; margin-top: 10px; }
+    li { background: #fff; margin-bottom: 6px; padding: 10px; border-radius: 6px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+    .left { display:flex; gap:10px; align-items:center; }
+    .actions button { margin-left: 6px; }
+    .total { text-align:right; margin-top: 12px; font-weight:700; }
+  </style>
+</head>
+<body>
+  <h1>Expense Tracker</h1>
+
+  <div class="controls">
+    <input id="expenseName" type="text" placeholder="Expense name" />
+    <input id="expenseAmount" type="number" placeholder="Amount" />
+    <button id="addBtn">Add</button>
+    <button id="exportBtn">Export CSV</button>
+  </div>
+
+  <h2>Expenses</h2>
+  <ul id="expenseList"></ul>
+
+  <div class="total">Total: ₹<span id="total">0</span></div>
+
+  <script src="render.js"></script>
+</body>
+</html>
